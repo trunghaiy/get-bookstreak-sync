@@ -3,14 +3,14 @@
   <channel>
     <title>BookStreak Sync</title>
     <item>
-      <title>Version 1.1.16</title>
-      <pubDate>Sun, 25 Oct 2026 08:30:26 +0700</pubDate>
-      <sparkle:version>1.1.16</sparkle:version>
-      <sparkle:shortVersionString>1.1.16</sparkle:shortVersionString>
+      <title>Version 1.1.17</title>
+      <pubDate>Thu, 12 Nov 2026 23:43:24 +0700</pubDate>
+      <sparkle:version>1.1.17</sparkle:version>
+      <sparkle:shortVersionString>1.1.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/trunghaiy/get-bookstreak-sync/releases/download/v1.1.16/BookStreakSync_1.1.16.zip"
+      <enclosure url="https://github.com/trunghaiy/get-bookstreak-sync/releases/download/v1.1.17/BookStreakSync_1.1.17.zip"
                  type="application/octet-stream"
-                 sparkle:edSignature="ldEOULX1dFeZsnqqCbpIXvgrDGAebBoXyXpthKWwnHvbrhUkBdQGuNRK+Qh2acw3Zj0H/YTXdeRFblFWZ4DfDg==" length="1593092" />
+                 sparkle:edSignature="ESmlawReRtrA1SxzSaO8yfSLAh/a1wDcDbb65hYzm1VL7mz4mgO458s/IqpLq5aBDU6yrvLvOIYz4YaCRyjTAg==" length="1593189" />
     </item>
   </channel>
 </rss>
